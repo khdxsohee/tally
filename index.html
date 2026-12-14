@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tally</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>tally</h1>
+  <button id="add">+ counter</button>
+</header>
+<main id="list"></main>
+<template id="tpl">
+  <div class="counter" data-id="">
+    <div class="row">
+      <input class="name" type="text" spellcheck="false">
+      <button class="del" aria-label="delete">×</button>
+    </div>
+    <div class="row">
+      <button class="dec" aria-label="decrement">−</button>
+      <span class="val">0</span>
+      <button class="inc" aria-label="increment">+</button>
+    </div>
+  </div>
+</template>
+<script src="script.js"></script>
+</body>
+</html>
